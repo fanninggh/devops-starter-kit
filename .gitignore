@@ -1,0 +1,15 @@
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Sensitive data
+.env
+secrets/
+credentials*
+
+# OS files
+.DS_Store
+Thumbs.db
