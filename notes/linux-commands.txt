@@ -1,0 +1,10 @@
+ pwd: Print working directory
+# - ls: List files
+# - cd: Change directory
+# - mkdir: Make directory
+# - cp: Copy files
+# - mv: Move/rename files
+# - rm: Remove files
+# - cat: Concatenate files
+# - grep: Search text
+# - chmod: Change permissions
